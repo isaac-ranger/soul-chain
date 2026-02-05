@@ -1,0 +1,18 @@
+# Runtime data (generated per-agent, never committed)
+keys/
+chain/
+peers/
+audit/
+genesis.json
+config.json
+
+# Private deployment scripts
+deploy/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Secret key material
+*.key

@@ -1,0 +1,41 @@
+{
+  "protocol": "soulchain/1",
+  "agent_id": "AGENT_ID_HERE",
+  "soul_path": "SOUL_MD_PATH_HERE",
+  "soulchain_home": "SOULCHAIN_HOME_PATH_HERE",
+  "keys": {
+    "name": "agent",
+    "dir": "${SOULCHAIN_HOME}/keys"
+  },
+  "chain": {
+    "path": "${SOULCHAIN_HOME}/chain/SOUL.CHAIN.jsonl"
+  },
+  "peers": {
+    "dir": "${SOULCHAIN_HOME}/peers"
+  },
+  "audit": {
+    "dir": "${SOULCHAIN_HOME}/audit"
+  },
+  "relay": {
+    "type": "git",
+    "own_repo": "",
+    "peer_repos": {},
+    "branch": "main"
+  },
+  "verification": {
+    "cadence_hours": 24,
+    "adaptive_cadence_hours": 1,
+    "liveness_ttl_hours": 24,
+    "suspend_after_days": 7,
+    "evict_after_days": 30
+  },
+  "quorum": {
+    "min_keepers": 3,
+    "verify_threshold": 2
+  },
+  "rate_limits": {
+    "major_per_quarter": 1,
+    "minor_per_month": 4
+  },
+  "bootstrap_mode": true
+}
